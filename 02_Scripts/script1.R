@@ -7,3 +7,7 @@ boxplot(x, col="seagreen", main= "Boxplot of x")
 dev.off
 
 y<- rnorm(1000)
+
+pdf("03_Results/Boxplot_y.pdf")
+boxplot(y, col="blue", main= "Boxplot of y")
+dev.off
