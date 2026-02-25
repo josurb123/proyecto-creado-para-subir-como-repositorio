@@ -1,5 +1,9 @@
-x<-rnorm
+x<-rnorm(1000)
+x
 
-pdf("02_Scripts/Boxplot_x.pdf")
+#lo que hace es crear un pdf de un boxplot y mandarlo a una carpeta de nuestro proyecto/repositorio
+pdf("03_Results/Boxplot_x.pdf")
 boxplot(x, col="seagreen", main= "Boxplot of x")
-dev.off()
+dev.off
+
+y<- rnorm(1000)
